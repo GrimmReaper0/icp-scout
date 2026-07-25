@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/GrimmReaper0/icp-scout/security/advisories/new
+    about: Report SSRF, local-file, credential, or privacy vulnerabilities privately.
+  - name: Questions and examples
+    url: https://github.com/GrimmReaper0/icp-scout/discussions
+    about: Ask setup questions or share a responsible research workflow.

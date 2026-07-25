@@ -1,0 +1,65 @@
+name: Bug report
+description: Report a reproducible problem in the CLI, crawler, dashboard, library, or MCP server.
+title: "bug: "
+labels: [bug, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Remove credentials, personal lead data, and private URLs before submitting.
+  - type: input
+    id: version
+    attributes:
+      label: ICP Scout version or commit
+      placeholder: v0.1.0 or commit SHA
+    validations:
+      required: true
+  - type: dropdown
+    id: interface
+    attributes:
+      label: Interface
+      options:
+        - CLI
+        - Dashboard
+        - MCP
+        - JavaScript API
+        - Docker / SearXNG setup
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include commands, a public or anonymized fixture, and the smallest configuration that reproduces the issue.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior and sanitized output
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node.js and operating-system version
+      placeholder: Node 22.16.0, Windows 11
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I removed API keys, cookies, personal data, and private network details.
+          required: true
+        - label: I searched existing issues.
+          required: true

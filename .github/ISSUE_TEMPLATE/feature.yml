@@ -1,0 +1,36 @@
+name: Feature proposal
+description: Propose a focused improvement backed by a real research workflow.
+title: "feat: "
+labels: [enhancement, needs-triage]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: Describe the current workflow and the concrete friction. Avoid solution-only requests.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence or fixture
+      description: A public example, sanitized HTML fixture, output sample, or measurement is especially useful.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      options:
+        - label: This preserves source evidence for material output.
+          required: true
+        - label: This is not guessed personal data, bulk sending, stealth crawling, or an access-control bypass.
+          required: true

@@ -1,0 +1,27 @@
+services:
+  searxng:
+    image: searxng/searxng:latest
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ./deploy/searxng/settings.yml:/etc/searxng/settings.yml:ro
+    environment:
+      SEARXNG_BASE_URL: http://localhost:8080/
+
+  icp-scout:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      - searxng
+    ports:
+      - "127.0.0.1:7331:7331"
+    environment:
+      SEARXNG_URL: http://searxng:8080
+      ICP_SCOUT_HOST: 0.0.0.0
+      ICP_SCOUT_PORT: 7331
+    volumes:
+      - icp-scout-runs:/home/node/app/.icpscout/runs
+
+volumes:
+  icp-scout-runs:

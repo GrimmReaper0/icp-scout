@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">ICP Scout</title>
+  <desc id="desc">Search the public web. Find companies that fit. Keep the evidence.</desc>
+  <rect width="1280" height="420" fill="#f4f0e8"/>
+  <path d="M0 32H1280M0 388H1280" stroke="#141414" stroke-width="3"/>
+  <g transform="translate(62 53)">
+    <circle cx="53" cy="53" r="50" fill="#c8ff32" stroke="#141414" stroke-width="4"/>
+    <circle cx="53" cy="53" r="27" fill="none" stroke="#141414" stroke-width="3"/>
+    <path d="M53 3V103M3 53H103" stroke="#141414" stroke-width="2" opacity=".3"/>
+    <circle cx="73" cy="35" r="8" fill="#3157ff" stroke="#141414" stroke-width="3"/>
+    <path d="M92 90l37 37" stroke="#141414" stroke-width="12" stroke-linecap="square"/>
+  </g>
+  <text x="218" y="107" fill="#141414" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="900" letter-spacing="-4">ICP SCOUT</text>
+  <rect x="219" y="126" width="174" height="31" fill="#3157ff"/>
+  <text x="232" y="148" fill="#fff" font-family="monospace" font-size="15" font-weight="700" letter-spacing="1.8">EVIDENCE FIRST</text>
+  <text x="64" y="243" fill="#141414" font-family="Arial, Helvetica, sans-serif" font-size="45" font-weight="800" letter-spacing="-1.8">Search the public web.</text>
+  <text x="64" y="296" fill="#141414" font-family="Arial, Helvetica, sans-serif" font-size="45" font-weight="800" letter-spacing="-1.8">Find companies that fit.</text>
+  <text x="64" y="349" fill="#3157ff" font-family="Arial, Helvetica, sans-serif" font-size="45" font-weight="900" letter-spacing="-1.8">Keep the evidence.</text>
+  <g transform="translate(792 177)">
+    <rect width="424" height="165" fill="#fffdf8" stroke="#141414" stroke-width="3"/>
+    <rect x="14" y="15" width="65" height="27" fill="#c8ff32" stroke="#141414" stroke-width="2"/>
+    <text x="28" y="34" fill="#141414" font-family="monospace" font-size="14" font-weight="800">FIT 93</text>
+    <text x="94" y="36" fill="#141414" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800">Sunbird Botanics</text>
+    <path d="M14 56H410" stroke="#d9d2c5" stroke-width="2"/>
+    <text x="18" y="82" fill="#6c6a64" font-family="monospace" font-size="13">✓ Required: shopify</text>
+    <text x="18" y="106" fill="#6c6a64" font-family="monospace" font-size="13">✓ Location: Singapore</text>
+    <text x="18" y="130" fill="#6c6a64" font-family="monospace" font-size="13">✓ Public email found</text>
+    <rect x="298" y="113" width="112" height="37" fill="#3157ff"/>
+    <text x="315" y="137" fill="#fff" font-family="monospace" font-size="12" font-weight="700">VIEW SOURCE ↗</text>
+  </g>
+  <text x="794" y="369" fill="#6c6a64" font-family="monospace" font-size="13">CLI · DASHBOARD · MCP · JSON · CSV</text>
+</svg>

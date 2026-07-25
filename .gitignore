@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+.icpscout/
+*.log
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: ICP Scout
+message: "If ICP Scout supports your research or publication, please cite the software using this metadata."
+type: software
+authors:
+  - name: ICP Scout contributors
+repository-code: "https://github.com/GrimmReaper0/icp-scout"
+url: "https://github.com/GrimmReaper0/icp-scout"
+version: 0.1.0
+date-released: 2026-07-25
+license: MIT
+keywords:
+  - lead generation
+  - company discovery
+  - public web research
+  - evidence
+  - model context protocol

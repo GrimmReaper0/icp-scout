@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/GrimmReaper0/icp-scout/main/icp-scout.schema.json",
+  "title": "ICP Scout configuration",
+  "description": "Configuration for evidence-backed public-web company discovery.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": { "type": "string", "maxLength": 120 },
+    "query": { "type": "string", "maxLength": 1000 },
+    "include": { "$ref": "#/$defs/stringList" },
+    "mustHave": { "$ref": "#/$defs/stringList" },
+    "exclude": { "$ref": "#/$defs/stringList" },
+    "locations": { "$ref": "#/$defs/stringList" },
+    "technologies": { "$ref": "#/$defs/stringList" },
+    "minScore": { "type": "number", "minimum": 0, "maximum": 100, "default": 35 },
+    "search": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "provider": { "enum": ["searxng", "brave"], "default": "searxng" },
+        "limit": { "type": "integer", "minimum": 1, "maximum": 100, "default": 20 },
+        "searxngUrl": { "type": "string", "format": "uri" }
+      }
+    },
+    "crawl": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "maxPages": { "type": "integer", "minimum": 1, "maximum": 12, "default": 4 },
+        "concurrency": { "type": "integer", "minimum": 1, "maximum": 12, "default": 3 },
+        "timeoutMs": { "type": "integer", "minimum": 1000, "maximum": 60000, "default": 12000 },
+        "maxBytes": { "type": "integer", "minimum": 100000, "maximum": 5000000, "default": 1500000 },
+        "respectRobots": { "type": "boolean", "default": true },
+        "verifyMx": { "type": "boolean", "default": false },
+        "allowPrivate": { "type": "boolean", "default": false }
+      }
+    },
+    "output": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "directory": { "type": "string", "default": ".icpscout/runs" },
+        "save": { "type": "boolean", "default": true }
+      }
+    }
+  },
+  "$defs": {
+    "stringList": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true,
+      "maxItems": 100
+    }
+  }
+}

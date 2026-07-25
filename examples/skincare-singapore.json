@@ -1,0 +1,29 @@
+{
+  "$schema": "../icp-scout.schema.json",
+  "name": "Shopify skincare brands in Singapore",
+  "query": "independent skincare and beauty brands based in Singapore using Shopify",
+  "include": ["skincare", "beauty", "direct-to-consumer"],
+  "mustHave": ["shopify"],
+  "exclude": ["agency", "marketplace", "directory"],
+  "locations": ["Singapore"],
+  "technologies": ["Shopify"],
+  "minScore": 45,
+  "search": {
+    "provider": "searxng",
+    "limit": 25,
+    "searxngUrl": "http://localhost:8080"
+  },
+  "crawl": {
+    "maxPages": 4,
+    "concurrency": 3,
+    "timeoutMs": 12000,
+    "maxBytes": 1500000,
+    "respectRobots": true,
+    "verifyMx": false,
+    "allowPrivate": false
+  },
+  "output": {
+    "directory": ".icpscout/runs",
+    "save": true
+  }
+}

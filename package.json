@@ -1,0 +1,72 @@
+{
+  "name": "icp-scout",
+  "version": "0.1.0",
+  "description": "Find companies that match your ideal customer profile using the public web \u2014 with evidence for every lead.",
+  "type": "module",
+  "bin": {
+    "icp-scout": "src/cli.mjs"
+  },
+  "main": "./src/index.mjs",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.mjs"
+    },
+    "./schema": "./icp-scout.schema.json"
+  },
+  "files": [
+    "src",
+    "types",
+    "docs",
+    "examples",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "icp-scout.schema.json",
+    "compose.yml",
+    "deploy/searxng/settings.yml"
+  ],
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "demo": "node src/cli.mjs demo",
+    "test": "node --test --test-reporter=spec test/*.test.mjs",
+    "lint": "node scripts/check.mjs",
+    "check": "npm run lint && npm test",
+    "start": "node src/cli.mjs",
+    "serve": "node src/cli.mjs serve",
+    "prepare:repo": "node scripts/prepare-repo.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "keywords": [
+    "lead-generation",
+    "prospecting",
+    "sales-intelligence",
+    "mcp",
+    "model-context-protocol",
+    "web-crawling",
+    "searxng",
+    "local-first",
+    "open-source",
+    "zero-dependency"
+  ],
+  "author": "ICP Scout contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GrimmReaper0/icp-scout.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GrimmReaper0/icp-scout/issues"
+  },
+  "homepage": "https://github.com/GrimmReaper0/icp-scout#readme",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "sideEffects": false
+}

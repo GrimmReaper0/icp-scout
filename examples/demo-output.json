@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "demo-2026-07-25T08-16-24-162Z-independent-skincare-and-bea-4dc108",
+  "createdAt": "2026-07-25T08:16:24.163Z",
+  "query": "independent skincare and beauty brands based in Singapore using Shopify",
+  "provider": "direct",
+  "icp": {
+    "name": "Shopify skincare brands in Singapore",
+    "description": "independent skincare and beauty brands based in Singapore using Shopify",
+    "include": [
+      "skincare",
+      "beauty",
+      "direct-to-consumer"
+    ],
+    "mustHave": [
+      "shopify"
+    ],
+    "exclude": [
+      "agency",
+      "marketplace",
+      "directory"
+    ],
+    "locations": [
+      "Singapore"
+    ],
+    "technologies": [
+      "Shopify"
+    ],
+    "minScore": 35
+  },
+  "options": {
+    "crawl": {
+      "maxPages": 3,
+      "concurrency": 4,
+      "timeoutMs": 5000,
+      "maxBytes": 500000,
+      "respectRobots": true,
+      "verifyMx": false,
+      "allowPrivate": true
+    },
+    "minScore": 0,
+    "llmModel": null
+  },
+  "stats": {
+    "discovered": 4,
+    "scanned": 4,
+    "qualified": 4,
+    "filteredOut": 0,
+    "errors": 0,
+    "durationMs": 350
+  },
+  "leads": [
+    {
+      "company": "Sunbird Botanics",
+      "domain": "sunbirdbotanics.co",
+      "website": "https://sunbirdbotanics.co",
+      "description": "An independent Singapore skincare brand making gentle, refillable botanical essentials.",
+      "locations": [
+        "Singapore",
+        "SG"
+      ],
+      "emails": [
+        {
+          "address": "hello@sunbirdbotanics.co",
+          "type": "role",
+          "mx": null
+        }
+      ],
+      "phones": [
+        "+65 6123 4567"
+      ],
+      "socials": {
+        "instagram": "https://instagram.com/sunbirdbotanics"
+      },
+      "technologies": [
+        {
+          "name": "Shopify",
+          "confidence": "medium",
+          "evidence": "…ttps://instagram.com/sunbirdbotanics\"]}</script> <script src=\"https://cdn.shopify.com/shopifycloud/storefront.js\"></script> <script src=\"https://static.kla…"
+        },
+        {
+          "name": "Klaviyo",
+          "confidence": "high",
+          "evidence": "…hopify.com/shopifycloud/storefront.js\"></script> <script src=\"https://static.klaviyo.com/onsite/js/klaviyo.js\"></script> </head><body> <nav><a href=\"/about\">O…"
+        }
+      ],
+      "score": 93,
+      "scoreBreakdown": {
+        "relevance": 30.3,
+        "include": 13.6,
+        "mustHave": 18.2,
+        "technology": 9.1,
+        "location": 9.1,
+        "contactability": 9.1,
+        "evidence": 4
+      },
+      "reasons": [
+        "Required: shopify",
+        "Tech: Shopify",
+        "Location: Singapore",
+        "Signals: skincare, beauty, direct-to-consumer",
+        "Relevant terms: independent, skincare, beauty, singapore, shopify",
+        "1 public email found"
+      ],
+      "evidence": [
+        {
+          "field": "company",
+          "value": "Sunbird Botanics",
+          "sourceUrl": "https://sunbirdbotanics.co/",
+          "quote": "Sunbird Botanics | Skincare made in Singapore"
+        },
+        {
+          "field": "location",
+          "value": "Singapore",
+          "sourceUrl": "https://sunbirdbotanics.co/",
+          "quote": "Singapore"
+        },
+        {
+          "field": "location",
+          "value": "SG",
+          "sourceUrl": "https://sunbirdbotanics.co/",
+          "quote": "SG"
+        },
+        {
+          "field": "technology",
+          "value": "Shopify",
+          "sourceUrl": "https://sunbirdbotanics.co/",
+          "quote": "…ttps://instagram.com/sunbirdbotanics\"]}</script> <script src=\"https://cdn.shopify.com/shopifycloud/storefront.js\"></script> <script src=\"https://static.kla…"
+        },
+        {
+          "field": "technology",
+          "value": "Klaviyo",
+          "sourceUrl": "https://sunbirdbotanics.co/",
+          "quote": "…hopify.com/shopifycloud/storefront.js\"></script> <script src=\"https://static.klaviyo.com/onsite/js/klaviyo.js\"></script> </head><body> <nav><a href=\"/about\">O…"
+        },
+        {
+          "field": "description",
+          "value": "An independent Singapore skincare brand making gentle, refillable botanical essentials.",
+          "sourceUrl": "https://sunbirdbotanics.co/",
+          "quote": "An independent Singapore skincare brand making gentle, refillable botanical essentials."
+        },
+        {
+          "field": "email",
+          "value": "hello@sunbirdbotanics.co",
+          "sourceUrl": "https://sunbirdbotanics.co/contact",
+          "quote": "…ontact | Sunbird Botanics Contact Retail and collaboration enquiries: hello@sunbirdbotanics.co hello@sunbirdbotanics.co"
+        }
+      ],
+      "pagesScanned": [
+        {
+          "url": "https://sunbirdbotanics.co/",
+          "title": "Sunbird Botanics | Skincare made in Singapore",
+          "bytes": 1225
+        },
+        {
+          "url": "https://sunbirdbotanics.co/about",
+          "title": "Our story | Sunbird Botanics",
+          "bytes": 305
+        },
+        {
+          "url": "https://sunbirdbotanics.co/contact",
+          "title": "Contact | Sunbird Botanics",
+          "bytes": 224
+        }
+      ],
+      "warnings": [],
+      "lastChecked": "2026-07-25T08:16:24.159Z"
+    },
+    {
+      "company": "Moss & Mirth",
+      "domain": "mossandmirth.sg",
+      "website": "https://mossandmirth.sg",
+      "description": "Singapore-made candles, soaps, and slow-living gifts sold online.",
+      "locations": [
+        "Singapore",
+        "SG"
+      ],
+      "emails": [
+        {
+          "address": "studio@mossandmirth.sg",
+          "type": "named",
+          "mx": null
+        }
+      ],
+      "phones": [],
+      "socials": {},
+      "technologies": [
+        {
+          "name": "Shopify",
+          "confidence": "medium",
+          "evidence": "…ty\":\"Singapore\",\"addressCountry\":\"SG\"}}</script> <script src=\"https://cdn.shopify.com/s/files/theme.js\"></script> </head><body><a href=\"/about\">About</a><a…"
+        }
+      ],
+      "score": 72,
+      "scoreBreakdown": {
+        "relevance": 18.2,
+        "include": 4.5,
+        "mustHave": 18.2,
+        "technology": 9.1,
+        "location": 9.1,
+        "contactability": 9.1,
+        "evidence": 3.4
+      },
+      "reasons": [
+        "Required: shopify",
+        "Tech: Shopify",
+        "Location: Singapore",
+        "Signals: direct-to-consumer",
+        "Relevant terms: independent, singapore, shopify",
+        "1 public email found"
+      ],
+      "evidence": [
+        {
+          "field": "company",
+          "value": "Moss & Mirth",
+          "sourceUrl": "https://mossandmirth.sg/",
+          "quote": "Moss & Mirth — Singapore home rituals"
+        },
+        {
+          "field": "location",
+          "value": "Singapore",
+          "sourceUrl": "https://mossandmirth.sg/",
+          "quote": "Singapore"
+        },
+        {
+          "field": "location",
+          "value": "SG",
+          "sourceUrl": "https://mossandmirth.sg/",
+          "quote": "SG"
+        },
+        {
+          "field": "technology",
+          "value": "Shopify",
+          "sourceUrl": "https://mossandmirth.sg/",
+          "quote": "…ty\":\"Singapore\",\"addressCountry\":\"SG\"}}</script> <script src=\"https://cdn.shopify.com/s/files/theme.js\"></script> </head><body><a href=\"/about\">About</a><a…"
+        },
+        {
+          "field": "description",
+          "value": "Singapore-made candles, soaps, and slow-living gifts sold online.",
+          "sourceUrl": "https://mossandmirth.sg/",
+          "quote": "Singapore-made candles, soaps, and slow-living gifts sold online."
+        },
+        {
+          "field": "email",
+          "value": "studio@mossandmirth.sg",
+          "sourceUrl": "https://mossandmirth.sg/contact",
+          "quote": "Contact Moss & Mirth studio@mossandmirth.sg studio@mossandmirth.sg"
+        }
+      ],
+      "pagesScanned": [
+        {
+          "url": "https://mossandmirth.sg/",
+          "title": "Moss & Mirth — Singapore home rituals",
+          "bytes": 708
+        },
+        {
+          "url": "https://mossandmirth.sg/about",
+          "title": "About Moss & Mirth",
+          "bytes": 191
+        },
+        {
+          "url": "https://mossandmirth.sg/contact",
+          "title": "Contact Moss & Mirth",
+          "bytes": 155
+        }
+      ],
+      "warnings": [],
+      "lastChecked": "2026-07-25T08:16:24.161Z"
+    },
+    {
+      "company": "PixelFoundry Agency",
+      "domain": "pixelfoundry.agency",
+      "website": "https://pixelfoundry.agency",
+      "description": "A Singapore ecommerce agency building Shopify stores for beauty brands.",
+      "locations": [
+        "Singapore",
+        "SG"
+      ],
+      "emails": [
+        {
+          "address": "newbusiness@pixelfoundry.agency",
+          "type": "named",
+          "mx": null
+        }
+      ],
+      "phones": [],
+      "socials": {},
+      "technologies": [
+        {
+          "name": "Shopify",
+          "confidence": "medium",
+          "evidence": "…ty\":\"Singapore\",\"addressCountry\":\"SG\"}}</script> <script src=\"https://cdn.shopify.com/shopifycloud/agency-demo.js\"></script> </head><body><a href=\"/contact…"
+        }
+      ],
+      "score": 48,
+      "scoreBreakdown": {
+        "relevance": 24.2,
+        "include": 4.5,
+        "mustHave": 18.2,
+        "technology": 9.1,
+        "location": 9.1,
+        "contactability": 9.1,
+        "evidence": 3.4,
+        "exclusions": -30
+      },
+      "reasons": [
+        "Required: shopify",
+        "Tech: Shopify",
+        "Location: Singapore",
+        "Signals: beauty",
+        "Relevant terms: beauty, brands, singapore, shopify",
+        "1 public email found",
+        "Excluded signal: agency"
+      ],
+      "evidence": [
+        {
+          "field": "company",
+          "value": "PixelFoundry Agency",
+          "sourceUrl": "https://pixelfoundry.agency/",
+          "quote": "PixelFoundry | Shopify agency Singapore"
+        },
+        {
+          "field": "location",
+          "value": "Singapore",
+          "sourceUrl": "https://pixelfoundry.agency/",
+          "quote": "Singapore"
+        },
+        {
+          "field": "location",
+          "value": "SG",
+          "sourceUrl": "https://pixelfoundry.agency/",
+          "quote": "SG"
+        },
+        {
+          "field": "technology",
+          "value": "Shopify",
+          "sourceUrl": "https://pixelfoundry.agency/",
+          "quote": "…ty\":\"Singapore\",\"addressCountry\":\"SG\"}}</script> <script src=\"https://cdn.shopify.com/shopifycloud/agency-demo.js\"></script> </head><body><a href=\"/contact…"
+        },
+        {
+          "field": "description",
+          "value": "A Singapore ecommerce agency building Shopify stores for beauty brands.",
+          "sourceUrl": "https://pixelfoundry.agency/",
+          "quote": "A Singapore ecommerce agency building Shopify stores for beauty brands."
+        },
+        {
+          "field": "email",
+          "value": "newbusiness@pixelfoundry.agency",
+          "sourceUrl": "https://pixelfoundry.agency/contact",
+          "quote": "Contact PixelFoundry newbusiness@pixelfoundry.agency newbusiness@pixelfoundry.agency"
+        }
+      ],
+      "pagesScanned": [
+        {
+          "url": "https://pixelfoundry.agency/",
+          "title": "PixelFoundry | Shopify agency Singapore",
+          "bytes": 723
+        },
+        {
+          "url": "https://pixelfoundry.agency/contact",
+          "title": "Contact PixelFoundry",
+          "bytes": 173
+        }
+      ],
+      "warnings": [],
+      "lastChecked": "2026-07-25T08:16:24.024Z"
+    },
+    {
+      "company": "Northline Labs",
+      "domain": "northlinelabs.co.uk",
+      "website": "https://northlinelabs.co.uk",
+      "description": "A London laboratory helping established brands formulate cosmetic products.",
+      "locations": [
+        "London",
+        "GB"
+      ],
+      "emails": [
+        {
+          "address": "projects@northlinelabs.co.uk",
+          "type": "named",
+          "mx": null
+        }
+      ],
+      "phones": [],
+      "socials": {},
+      "technologies": [],
+      "score": 18,
+      "scoreBreakdown": {
+        "relevance": 6.1,
+        "include": 0,
+        "mustHave": 0,
+        "technology": 0,
+        "location": 0,
+        "contactability": 9.1,
+        "evidence": 2.8
+      },
+      "reasons": [
+        "Relevant terms: brands",
+        "1 public email found",
+        "Missing required: shopify"
+      ],
+      "evidence": [
+        {
+          "field": "company",
+          "value": "Northline Labs",
+          "sourceUrl": "https://northlinelabs.co.uk/",
+          "quote": "Northline Labs | Cosmetic formulation partner"
+        },
+        {
+          "field": "location",
+          "value": "London",
+          "sourceUrl": "https://northlinelabs.co.uk/",
+          "quote": "London"
+        },
+        {
+          "field": "location",
+          "value": "GB",
+          "sourceUrl": "https://northlinelabs.co.uk/",
+          "quote": "GB"
+        },
+        {
+          "field": "description",
+          "value": "A London laboratory helping established brands formulate cosmetic products.",
+          "sourceUrl": "https://northlinelabs.co.uk/",
+          "quote": "A London laboratory helping established brands formulate cosmetic products."
+        },
+        {
+          "field": "email",
+          "value": "projects@northlinelabs.co.uk",
+          "sourceUrl": "https://northlinelabs.co.uk/contact",
+          "quote": "Contact Northline Labs projects@northlinelabs.co.uk projects@northlinelabs.co.uk"
+        }
+      ],
+      "pagesScanned": [
+        {
+          "url": "https://northlinelabs.co.uk/",
+          "title": "Northline Labs | Cosmetic formulation partner",
+          "bytes": 718
+        },
+        {
+          "url": "https://northlinelabs.co.uk/contact",
+          "title": "Contact Northline Labs",
+          "bytes": 169
+        }
+      ],
+      "warnings": [],
+      "lastChecked": "2026-07-25T08:16:24.020Z"
+    }
+  ],
+  "allScores": [
+    {
+      "company": "Sunbird Botanics",
+      "domain": "sunbirdbotanics.co",
+      "score": 93
+    },
+    {
+      "company": "Moss & Mirth",
+      "domain": "mossandmirth.sg",
+      "score": 72
+    },
+    {
+      "company": "PixelFoundry Agency",
+      "domain": "pixelfoundry.agency",
+      "score": 48
+    },
+    {
+      "company": "Northline Labs",
+      "domain": "northlinelabs.co.uk",
+      "score": 18
+    }
+  ],
+  "errors": []
+}

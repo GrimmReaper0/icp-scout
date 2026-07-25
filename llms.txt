@@ -1,0 +1,27 @@
+# ICP Scout
+
+> Evidence-first company discovery from the public web.
+
+ICP Scout is a zero-runtime-dependency Node.js CLI, dashboard, library, and MCP server. It searches for candidate company websites, safely crawls a bounded set of public pages, extracts structured company facts and public business contacts, detects technology signals, assigns a deterministic ICP-fit score, and preserves source evidence.
+
+## Start
+
+- Offline demo: `npm run demo`
+- Local dashboard: `npm run serve`
+- CLI help: `node src/cli.mjs help`
+- Validation: `npm run check`
+
+## Important files
+
+- `README.md`: product overview and quick start
+- `src/pipeline.mjs`: discovery and scan orchestration
+- `src/crawl/fetch-safe.mjs`: URL, DNS, redirect, timeout, and size protections
+- `src/crawl/crawler.mjs`: respectful bounded site crawl
+- `src/scoring.mjs`: deterministic scoring
+- `src/mcp/server.mjs`: MCP stdio server
+- `docs/RESPONSIBLE_USE.md`: scope and safe-use boundaries
+- `icp-scout.schema.json`: configuration schema
+
+## Constraints
+
+Do not remove SSRF protections, robots.txt support, response limits, evidence provenance, or CSV formula neutralization. Do not add guessed personal emails, authentication bypasses, stealth crawling, or mass outreach behavior.
