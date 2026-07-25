@@ -1,8 +1,11 @@
 name: Release to npm
 
 on:
-  release:
-    types: [published]
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: "Type 'publish' to confirm npm release"
+        required: true
 
 permissions:
   contents: read
