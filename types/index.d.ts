@@ -110,8 +110,9 @@ export function runDemo(options?: { save?: boolean; directory?: string; onProgre
 export function rerankWithOpenAiCompatible(leads: Lead[], icp: IcpDefinition, options?: Record<string, string>): Promise<Lead[]>;
 export function runMcpServer(options?: { runDirectory?: string }): Promise<void>;
 export function leadsToCsv(leads: Lead[]): string;
+export function leadsToNdjson(leads: Lead[]): string;
 export function createRunId(query: string): string;
-export function exportRun(run: ScoutRun, outputPath: string): Promise<string>;
+export function exportRun(run: ScoutRun, outputPath: string, format?: 'json' | 'csv' | 'ndjson'): Promise<string>;
 export function listRuns(directory?: string): Promise<Array<{ id: string; query: string; createdAt: string; leadCount: number; provider: string }>>;
 export function readRun(id: string, directory?: string): Promise<ScoutRun>;
 export function saveRun(run: ScoutRun, directory?: string): Promise<string>;

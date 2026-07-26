@@ -7,6 +7,7 @@ import { runDemo } from './demo/run.mjs';
 import { errorDetails } from './errors.mjs';
 import { runMcpServer } from './mcp/server.mjs';
 import { exportRun, listRuns, readRun } from './output/files.mjs';
+import { leadsToNdjson } from './output/ndjson.mjs';
 import { colors, formatRun } from './output/terminal.mjs';
 import { discoverLeads, scanWebsites } from './pipeline.mjs';
 import { createProvider } from './providers/index.mjs';
@@ -32,7 +33,8 @@ COMMANDS
 
 COMMON OPTIONS
   -c, --config <file>          JSON configuration file
-  -o, --output <file>          Also export the result as .json or .csv
+  -o, --output <file>          Also export the result as .json, .csv, or .ndjson
+      --format <format>        Output format: json or ndjson
       --json                   Print machine-readable JSON
       --no-save                Do not save under .icpscout/runs
       --min-score <0-100>      Minimum fit score (default: 35)
@@ -133,10 +135,13 @@ function progress(event, quiet) {
 
 /** @param {Record<string, any>} run @param {Record<string, any>} options */
 async function printRun(run, options) {
-  if (options.output) run.exportedTo = await exportRun(run, options.output);
-  if (options.json) process.stdout.write(`${JSON.stringify(run, null, 2)}\n`);
+  const format = options.format ? String(options.format).toLowerCase() : undefined;
+  if (format && !['json', 'ndjson'].includes(format)) throw new Error('Option --format must be json or ndjson.');
+  if (options.output) run.exportedTo = await exportRun(run, options.output, format);
+  if (format === 'ndjson') process.stdout.write(leadsToNdjson(run.leads ?? []));
+  else if (options.json || format === 'json') process.stdout.write(`${JSON.stringify(run, null, 2)}\n`);
   else process.stdout.write(`${formatRun(run)}\n`);
-  if (run.exportedTo && !options.json) process.stdout.write(`${colors.dim('Exported:')} ${run.exportedTo}\n`);
+  if (run.exportedTo && !options.json && !format) process.stdout.write(`${colors.dim('Exported:')} ${run.exportedTo}\n`);
 }
 
 /** @param {string[]} args */

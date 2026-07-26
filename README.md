@@ -68,7 +68,7 @@ npm run serve
 | **Find companies, not random pages** | Filters aggregators, deduplicates domains, and crawls company-owned sites. |
 | **Know why a lead matched** | Produces a 0–100 deterministic score with a point-by-point breakdown. |
 | **Verify the useful facts** | Keeps source URLs and short evidence excerpts for company, location, email, technology, and description signals. |
-| **Avoid another data silo** | Exports plain JSON and safe CSV; saved runs are ordinary local files. |
+| **Avoid another data silo** | Exports plain JSON, NDJSON, and safe CSV; saved runs are ordinary local files. |
 | **Use it from an agent** | Includes a dependency-free MCP stdio server with discovery, scanning, and run-history tools. |
 | **Keep the default footprint small** | Zero runtime dependencies; built on Node.js standard-library primitives. |
 
@@ -91,6 +91,14 @@ You can also pass a newline-delimited file:
 
 ```bash
 node src/cli.mjs scan --file examples/domains.txt --config examples/skincare-singapore.json
+```
+
+Stream one complete lead per line to tools such as `jq` or write the same
+format to a file:
+
+```bash
+node src/cli.mjs scan --file examples/domains.txt --format ndjson | jq -c 'select(.score >= 70)'
+node src/cli.mjs scan --file examples/domains.txt --format ndjson --output leads.ndjson
 ```
 
 ### 2. Discover companies with self-hosted SearXNG
@@ -194,7 +202,7 @@ flowchart LR
     H --> I[Deterministic scorer]
     I --> J[Evidence-backed leads]
     J --> K[Terminal]
-    J --> L[JSON / safe CSV]
+    J --> L[JSON / NDJSON / safe CSV]
     J --> M[Local dashboard]
     J --> N[MCP tools]
 ```
