@@ -2,6 +2,7 @@ import { snippetAround, unique } from '../util.mjs';
 
 const DEFINITIONS = [
   ['Shopify', [/cdn\.shopify\.com/i, /shopify\.theme/i, /myshopify\.com/i, /x-shopid/i]],
+  ['BigCommerce', [/cdn\d*\.bigcommerce\.com/i, /bigcommerce\.com\/s-/i, /window\.BCData/i, /stencil\/.*bigcommerce/i]],
   ['WooCommerce', [/woocommerce/i, /wc-ajax/i, /wp-content\/plugins\/woocommerce/i]],
   ['WordPress', [/wp-content/i, /wp-includes/i, /wordpress/i]],
   ['Webflow', [/webflow\.com/i, /data-wf-page/i]],

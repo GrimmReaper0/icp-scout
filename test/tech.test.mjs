@@ -14,3 +14,15 @@ test('detectTechnologies identifies evidence-backed web stack signals', () => {
   assert.ok(names.includes('Next.js'));
   assert.ok(technologies.every((item) => item.evidence.length > 0));
 });
+
+test('detectTechnologies identifies BigCommerce storefront signals', () => {
+  const html = `
+    <script>window.BCData = { csrf_token: "x" };</script>
+    <link href="https://cdn11.bigcommerce.com/s-abc123/stencil/style.css" rel="stylesheet">
+  `;
+  const technologies = detectTechnologies(html);
+  const bigcommerce = technologies.find((item) => item.name === 'BigCommerce');
+  assert.ok(bigcommerce, 'expected BigCommerce detection');
+  assert.equal(bigcommerce.confidence, 'high');
+  assert.match(bigcommerce.evidence, /bigcommerce|BCData/i);
+});
