@@ -4,6 +4,10 @@ All notable changes to ICP Scout are documented here. The project follows [Seman
 
 ## [Unreleased]
 
+### Added
+
+- BigCommerce storefront detection signatures with fixture coverage
+
 ### Planned
 
 - Pluggable extraction signatures
