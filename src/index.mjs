@@ -9,6 +9,7 @@ export { runDemo } from './demo/run.mjs';
 export { rerankWithOpenAiCompatible } from './llm/rerank.mjs';
 export { runMcpServer } from './mcp/server.mjs';
 export { leadsToCsv } from './output/csv.mjs';
+export { leadsToNdjson } from './output/ndjson.mjs';
 export { createRunId, exportRun, listRuns, readRun, saveRun } from './output/files.mjs';
 export { discoverLeads, scanWebsites } from './pipeline.mjs';
 export { BraveProvider, SearxngProvider, createProvider } from './providers/index.mjs';

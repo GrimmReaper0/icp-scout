@@ -16,4 +16,10 @@ test('CLI exposes help and a machine-readable offline demo', async () => {
   assert.equal(run.stats.scanned, 4);
   assert.equal(run.leads[0].company, 'Sunbird Botanics');
   assert.equal(demo.stderr, '');
+
+  const ndjson = await execFileAsync(process.execPath, ['src/cli.mjs', 'demo', '--no-save', '--format', 'ndjson', '--quiet'], { cwd });
+  const leads = ndjson.stdout.trim().split('\n').map((line) => JSON.parse(line));
+  assert.equal(leads.length, 4);
+  assert.equal(leads[0].company, 'Sunbird Botanics');
+  assert.equal(ndjson.stderr, '');
 });

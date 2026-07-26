@@ -3,6 +3,7 @@ import { mkdir, readFile, readdir, rename, stat, writeFile } from 'node:fs/promi
 import { basename, dirname, extname, join, resolve } from 'node:path';
 import { IcpScoutError } from '../errors.mjs';
 import { leadsToCsv } from './csv.mjs';
+import { leadsToNdjson } from './ndjson.mjs';
 import { slugify } from '../util.mjs';
 
 /** @param {string} query */
@@ -67,14 +68,17 @@ export async function readRun(id, directory = '.icpscout/runs') {
   }
 }
 
-/** @param {Record<string, any>} run @param {string} outputPath */
-export async function exportRun(run, outputPath) {
+/** @param {Record<string, any>} run @param {string} outputPath @param {'json' | 'csv' | 'ndjson'} [format] */
+export async function exportRun(run, outputPath, format) {
   const absolute = resolve(outputPath);
   await mkdir(dirname(absolute), { recursive: true });
   const extension = extname(absolute).toLowerCase();
-  const content = extension === '.csv'
+  const selectedFormat = format ?? (extension === '.csv' ? 'csv' : extension === '.ndjson' ? 'ndjson' : 'json');
+  const content = selectedFormat === 'csv'
     ? leadsToCsv(run.leads ?? [])
-    : `${JSON.stringify(run, null, 2)}\n`;
+    : selectedFormat === 'ndjson'
+      ? leadsToNdjson(run.leads ?? [])
+      : `${JSON.stringify(run, null, 2)}\n`;
   await writeFile(absolute, content, 'utf8');
   return absolute;
 }
