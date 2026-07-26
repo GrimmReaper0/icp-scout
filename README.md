@@ -9,8 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/GrimmReaper0/icp-scout/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/GrimmReaper0/icp-scout/ci.yml?branch=main&style=flat-square&label=tests"></a>
-  <a href="https://github.com/GrimmReaper0/icp-scout/releases/latest"><img alt="GitHub release" src="https://img.shields.io/github/v/release/GrimmReaper0/icp-scout?style=flat-square&label=release"></a>
-  <a href="https://github.com/GrimmReaper0/icp-scout/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/GrimmReaper0/icp-scout?style=flat-square&color=c8ff32&labelColor=141414"></a>
+  <a href="https://www.npmjs.com/package/icp-scout"><img alt="npm" src="https://img.shields.io/npm/v/icp-scout?style=flat-square"></a>
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-141414?style=flat-square"></a>
   <img alt="Zero runtime dependencies" src="https://img.shields.io/badge/runtime_dependencies-0-c8ff32?style=flat-square&labelColor=141414">
   <img alt="Node 20.11+" src="https://img.shields.io/badge/node-%E2%89%A520.11-3157ff?style=flat-square&labelColor=141414">
