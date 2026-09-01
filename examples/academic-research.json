@@ -1,0 +1,29 @@
+{
+  "$schema": "../icp-scout.schema.json",
+  "name": "Non-profits publishing open-access climate datasets",
+  "query": "non-profit organizations publishing open-access climate datasets and tools",
+  "include": ["open data", "dataset", "climate", "open-access", "API", "repository"],
+  "mustHave": [],
+  "exclude": ["consulting", "SaaS", "vendor", "news", "aggregator", "for-profit"],
+  "locations": [],
+  "technologies": [],
+  "minScore": 30,
+  "search": {
+    "provider": "searxng",
+    "limit": 40,
+    "searxngUrl": "http://localhost:8080"
+  },
+  "crawl": {
+    "maxPages": 5,
+    "concurrency": 3,
+    "timeoutMs": 15000,
+    "maxBytes": 2000000,
+    "respectRobots": true,
+    "verifyMx": false,
+    "allowPrivate": false
+  },
+  "output": {
+    "directory": ".icpscout/runs",
+    "save": true
+  }
+}
