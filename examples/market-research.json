@@ -1,0 +1,29 @@
+{
+  "$schema": "../icp-scout.schema.json",
+  "name": "Independent craft breweries in Germany with online ordering",
+  "query": "independent craft breweries in Germany with online shop or subscription",
+  "include": ["craft brewery", "brauerei", "independent brewery", "craft beer"],
+  "mustHave": [],
+  "exclude": ["retailer", "delivery app", "marketplace", "directory", "festival", "event"],
+  "locations": ["Germany", "Deutschland"],
+  "technologies": ["Shopify", "WooCommerce"],
+  "minScore": 30,
+  "search": {
+    "provider": "searxng",
+    "limit": 50,
+    "searxngUrl": "http://localhost:8080"
+  },
+  "crawl": {
+    "maxPages": 4,
+    "concurrency": 3,
+    "timeoutMs": 12000,
+    "maxBytes": 1500000,
+    "respectRobots": true,
+    "verifyMx": false,
+    "allowPrivate": false
+  },
+  "output": {
+    "directory": ".icpscout/runs",
+    "save": true
+  }
+}
