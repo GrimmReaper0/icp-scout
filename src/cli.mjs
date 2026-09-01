@@ -32,7 +32,8 @@ COMMANDS
 
 COMMON OPTIONS
   -c, --config <file>          JSON configuration file
-  -o, --output <file>          Also export the result as .json or .csv
+  -o, --output <file>          Also export the result as .json, .csv, or .ndjson
+      --format <json|csv|ndjson> Output format (defaults to file extension)
       --json                   Print machine-readable JSON
       --no-save                Do not save under .icpscout/runs
       --min-score <0-100>      Minimum fit score (default: 35)
@@ -66,6 +67,7 @@ EXAMPLES
 function parseArgs(argv) {
   const aliases = { c: 'config', o: 'output', p: 'provider', n: 'limit', h: 'help', v: 'version' };
   const booleanFlags = new Set(['json', 'help', 'version', 'verify-mx', 'allow-private', 'quiet', 'no-save']);
+  const valueFlags = new Set(['config', 'output', 'provider', 'limit', 'format']);
   const options = {};
   const positionals = [];
   for (let index = 0; index < argv.length; index += 1) {
@@ -83,6 +85,13 @@ function parseArgs(argv) {
     const key = aliases[rawKey] ?? rawKey;
     if (booleanFlags.has(key)) {
       options[key] = true;
+      continue;
+    }
+    if (valueFlags.has(key)) {
+      const value = inline !== undefined ? inline : argv[index + 1];
+      if (value === undefined || value.startsWith('-')) throw new Error(`Option --${key} requires a value.`);
+      options[key] = value;
+      if (inline === undefined) index += 1;
       continue;
     }
     const value = inline !== undefined ? inline : argv[index + 1];
@@ -133,7 +142,7 @@ function progress(event, quiet) {
 
 /** @param {Record<string, any>} run @param {Record<string, any>} options */
 async function printRun(run, options) {
-  if (options.output) run.exportedTo = await exportRun(run, options.output);
+  if (options.output) run.exportedTo = await exportRun(run, options.output, options.format);
   if (options.json) process.stdout.write(`${JSON.stringify(run, null, 2)}\n`);
   else process.stdout.write(`${formatRun(run)}\n`);
   if (run.exportedTo && !options.json) process.stdout.write(`${colors.dim('Exported:')} ${run.exportedTo}\n`);
@@ -253,3 +262,5 @@ main(process.argv.slice(2)).catch((error) => {
   if (details.hint) process.stderr.write(`${colors.dim('Hint:')} ${details.hint}\n`);
   process.exitCode = 1;
 });
+
+

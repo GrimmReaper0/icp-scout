@@ -28,6 +28,11 @@ test('run persistence is atomic, listable, readable, and exportable', async () =
   const csvPath = await exportRun(run, join(root, 'exports', 'run.csv'));
   assert.equal(JSON.parse(await readFile(jsonPath, 'utf8')).id, 'sample-run');
   assert.match(await readFile(csvPath, 'utf8'), /Acme,acme\.co/);
+
+  const ndjsonPath = await exportRun(run, join(root, 'exports', 'run.ndjson'));
+  const ndjsonLines = (await readFile(ndjsonPath, 'utf8')).trim().split('\n');
+  assert.equal(ndjsonLines.length, 1);
+  assert.equal(JSON.parse(ndjsonLines[0]).company, 'Acme');
 });
 
 test('readRun rejects path traversal', async () => {
@@ -37,3 +42,5 @@ test('readRun rejects path traversal', async () => {
 test('createRunId avoids collisions for simultaneous equivalent runs', () => {
   assert.notEqual(createRunId('same query'), createRunId('same query'));
 });
+
+
